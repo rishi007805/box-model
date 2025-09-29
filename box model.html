@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Box Model Example</title>
+  <style>
+    h1 {
+      margin: 0 0 10px 0;
+    }
+    h2 {
+      margin: 40px 40px 0 0;
+    }
+    div {
+      background-color: gray;
+      width: 400px;
+      border: 20px solid rgb(97, 134, 255);
+      padding: 60px;
+      margin: 30px;
+      height: 600px;
+    }
+    .outlinecls {
+      outline-style: outset;
+      outline-width: 50px;
+      outline-color: rgb(100, 237, 241);
+      padding: 50px;
+      margin: 60px;
+    }
+    .outlineoffset {
+      margin: 30px;
+      border: 1px solid green;
+      outline: 1px solid blue;
+      outline-offset: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Margin Collapse Example -->
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+
+  <!-- Paragraph Example -->
+  <h2>Paragraph 2</h2>
+  <p>
+    What did Microsoft do after an investigation revealed that Israel’s spy unit was using its surveillance software to gather information from Gaza and the West Bank? When did Unit 8200 begin the collaboration with Microsoft engineers? Aren’t Palestinian networks independent?
+  </p>
+
+  <!-- Box Model Example -->
+  <div>
+    On a night when India and Pakistan finally engaged in a close cricketing contest befitting an Asia Cup final, the spotlight was snatched away from the on-field proceedings because of the farce that unfolded long after Rinku Singh hit the winning runs with two balls remaining. <br><br>
+    Asia Cup 2025 Final: “Don’t want to be harsh, but Suryakumar disrespected cricket,” says Salman Agha. <br>
+    Salman claimed that Suryakumar has been a different person in public when it came to exchanging courtesy compared to how he behaved in private.
+  </div>
+
+  <!-- Outline Example -->
+  <h2 class="outlinecls">TVK comes to power in 2026, ruling Tamil Nadu</h2>
+
+  <!-- Outline Offset Example -->
+  <h3>Vijay enters politics</h3>
+  <p class="outlineoffset">
+    This paragraph has an outline 15px outside the border edge.
+  </p>
+
+</body>
+</html>
